@@ -1,0 +1,22 @@
+{
+  "name": "Aryan Public School & Junior College — Narhe, Pune",
+  "short_name": "APSJC Narhe",
+  "description": "Official website for Aryan Public School and Junior College (APSJC), Narhe, Pune — Pre-Primary to Junior College.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F6FAFF",
+  "theme_color": "#1D4ED8",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "/assets/aistudio/424882049_1463756460842856_4832870415161051059_n_0fc95e2d.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "/assets/aistudio/424882049_1463756460842856_4832870415161051059_n_0fc95e2d.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}

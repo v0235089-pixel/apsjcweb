@@ -1,0 +1,6 @@
+{
+  "name": "Aryan Public School & Junior College",
+  "description": "Official showcase website for Aryan Public School & Junior College (APSJC), Narhe, Pune, Maharashtra — exploring academics, campus facilities, student life, and admissions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

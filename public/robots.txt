@@ -1,0 +1,10 @@
+# Robots.txt for Aryan Public School & Junior College, Narhe, Pune
+# Replace the sitemap domain below with your exact registered .com domain if different.
+
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+Sitemap: https://www.aryanpublicschoolnarhe.com/sitemap.xml
